@@ -1,8 +1,8 @@
-﻿using System.Diagnostics;
+using System.Diagnostics;
 using System.Numerics;
 using System.Text;
 
-namespace BigInt9;
+namespace BigInt;
 
 public static class Program
 {

@@ -2,7 +2,7 @@
   <img src="assets/bigint-github-social-preview.png" alt="BigInt logo" width="1040" />
 </div>
 
-# BigInt9 — Comparing π Algorithms
+# BigInt — Comparing π Algorithms
 
 A C# console application that calculates π using two algorithms and compares their execution times and results. Both implementations use `System.Numerics.BigInteger` with integer arithmetic.
 
@@ -26,11 +26,11 @@ Keep local secrets in ignored files such as `.env` or `secrets.json`. Only commi
 From the repository root:
 
 ```powershell
-cd BigInt9
+cd BigInt
 dotnet run --configuration Release
 ```
 
-Run from the `BigInt9` directory because the application reads `PI_100000.txt` relative to the current working directory.
+Run from the `BigInt` directory because the application reads `PI_100000.txt` relative to the current working directory.
 
 The application calculates **100,000 decimal places** with each algorithm. Each calculation runs in its own `Task.Run` with a separate stopwatch. After `Task.WhenAll` completes, the application prints both execution times and checks each result against the reference file.
 
